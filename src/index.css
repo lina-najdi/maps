@@ -1,0 +1,46 @@
+@import "tailwindcss";
+
+@font-face {
+  font-family: 'IBMPlexSansArabicRegular';
+  src: url('./Fonts/IBMPlexSansArabic-Regular.ttf') format('truetype');
+  font-weight: 100 900;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'IBMPlexSansArabicBold';
+  src: url('./Fonts/IBMPlexSansArabic-Bold.ttf') format('truetype');
+  font-weight: 100 900;
+  font-style: bold;
+}
+
+@font-face {
+  font-family: 'IBMPlexSansArabicLight';
+  src: url('./Fonts/IBMPlexSansArabic-Light.ttf') format('truetype');
+  font-weight: 100 900;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'IBMPlexSansArabicMedium';
+  src: url('./Fonts/IBMPlexSansArabic-Medium.ttf') format('truetype');
+  font-weight: 100 900;
+  font-style: normal;
+}
+
+
+@theme {
+  --font-arabic: 'IBMPlexSansArabicRegular', sans-serif;
+  --font-arabic-bold: 'IBMPlexSansArabicBold', sans-serif;
+  --font-arabic-light: 'IBMPlexSansArabicLight', sans-serif;
+  --font-arabic-med: 'IBMPlexSansArabicMedium', sans-serif;
+}
+
+@theme {
+  --animate-cursor: cursor 0.5s infinite;
+
+  @keyframes cursor {
+    from { opacity: 0; }
+    to   { opacity: 1; }
+  }
+}
