@@ -1,4 +1,4 @@
-# خريطة مكة المكرمة · Makkah Interactive Map
+# Makkah Interactive Map
 
 An interactive, Arabic-first (RTL) web map of Makkah Al-Mukarramah. You can explore key landmarks and services by category, draw your own places on the map with a name and description, and export what you drew as GeoJSON.
 
@@ -9,12 +9,12 @@ Built with **React 19**, **Vite**, **Leaflet**, and **Tailwind CSS v4**.
 ## Features
 
 - **Category layers.** Toggle markers on and off from the sidebar for:
-  - 🕌 Mosques (مساجد): Al-Kaaba, Masjid Nimrah, Masjid Al-Khaif, Al-Mash'ar Al-Haram, and more
-  - 🏥 Hospitals (مستشفيات)
-  - ⛺ Holy sites (المشاعر): Mina, Arafat, Muzdalifah
-  - 🚒 Civil Defense (الدفاع المدني)
-  - 🛍️ Shopping malls (مراكز تجارية)
-  - 🚓 Police stations (الشرطة)
+  - 🕌 Mosques : Al-Kaaba, Masjid Nimrah, Masjid Al-Khaif, Al-Mash'ar Al-Haram, and more
+  - 🏥 Hospitals 
+  - ⛺ Holy sites : Mina, Arafat, Muzdalifah
+  - 🚒 Civil Defense
+  - 🛍️ Shopping malls 
+  - 🚓 Police stations 
 - **Rich popups.** Markers show the place name and, where one exists, a photo. Clicking a marker flies the map to it, and clicking it again flies back to the city view.
 - **Auto-fit.** Turning on a layer zooms the map so all of that layer's places fit on screen.
 - **Locate me.** Shows your current position with `leaflet.locatecontrol`. Turning it off returns the map to Makkah.
